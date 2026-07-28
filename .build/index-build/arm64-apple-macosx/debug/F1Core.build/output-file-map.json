@@ -1,0 +1,54 @@
+{
+  "": {
+    "swift-dependencies": "/Users/bstar/Desktop/F1UI/.build/index-build/arm64-apple-macosx/debug/F1Core.build/master.swiftdeps"
+  },
+  "/Users/bstar/Desktop/F1Core/Sources/F1Core/Engines/TimingEngine.swift": {
+    "dependencies": "/Users/bstar/Desktop/F1UI/.build/index-build/arm64-apple-macosx/debug/F1Core.build/TimingEngine.d",
+    "object": "/Users/bstar/Desktop/F1UI/.build/index-build/arm64-apple-macosx/debug/F1Core.build/TimingEngine.swift.o",
+    "swiftmodule": "/Users/bstar/Desktop/F1UI/.build/index-build/arm64-apple-macosx/debug/F1Core.build/TimingEngine~partial.swiftmodule",
+    "swift-dependencies": "/Users/bstar/Desktop/F1UI/.build/index-build/arm64-apple-macosx/debug/F1Core.build/TimingEngine.swiftdeps",
+    "diagnostics": "/Users/bstar/Desktop/F1UI/.build/index-build/arm64-apple-macosx/debug/F1Core.build/TimingEngine.dia"
+  },
+  "/Users/bstar/Desktop/F1Core/Sources/F1Core/Models/Delta.swift": {
+    "dependencies": "/Users/bstar/Desktop/F1UI/.build/index-build/arm64-apple-macosx/debug/F1Core.build/Delta.d",
+    "object": "/Users/bstar/Desktop/F1UI/.build/index-build/arm64-apple-macosx/debug/F1Core.build/Delta.swift.o",
+    "swiftmodule": "/Users/bstar/Desktop/F1UI/.build/index-build/arm64-apple-macosx/debug/F1Core.build/Delta~partial.swiftmodule",
+    "swift-dependencies": "/Users/bstar/Desktop/F1UI/.build/index-build/arm64-apple-macosx/debug/F1Core.build/Delta.swiftdeps",
+    "diagnostics": "/Users/bstar/Desktop/F1UI/.build/index-build/arm64-apple-macosx/debug/F1Core.build/Delta.dia"
+  },
+  "/Users/bstar/Desktop/F1Core/Sources/F1Core/Models/Driver.swift": {
+    "dependencies": "/Users/bstar/Desktop/F1UI/.build/index-build/arm64-apple-macosx/debug/F1Core.build/Driver.d",
+    "object": "/Users/bstar/Desktop/F1UI/.build/index-build/arm64-apple-macosx/debug/F1Core.build/Driver.swift.o",
+    "swiftmodule": "/Users/bstar/Desktop/F1UI/.build/index-build/arm64-apple-macosx/debug/F1Core.build/Driver~partial.swiftmodule",
+    "swift-dependencies": "/Users/bstar/Desktop/F1UI/.build/index-build/arm64-apple-macosx/debug/F1Core.build/Driver.swiftdeps",
+    "diagnostics": "/Users/bstar/Desktop/F1UI/.build/index-build/arm64-apple-macosx/debug/F1Core.build/Driver.dia"
+  },
+  "/Users/bstar/Desktop/F1Core/Sources/F1Core/Models/SectorSplit.swift": {
+    "dependencies": "/Users/bstar/Desktop/F1UI/.build/index-build/arm64-apple-macosx/debug/F1Core.build/SectorSplit.d",
+    "object": "/Users/bstar/Desktop/F1UI/.build/index-build/arm64-apple-macosx/debug/F1Core.build/SectorSplit.swift.o",
+    "swiftmodule": "/Users/bstar/Desktop/F1UI/.build/index-build/arm64-apple-macosx/debug/F1Core.build/SectorSplit~partial.swiftmodule",
+    "swift-dependencies": "/Users/bstar/Desktop/F1UI/.build/index-build/arm64-apple-macosx/debug/F1Core.build/SectorSplit.swiftdeps",
+    "diagnostics": "/Users/bstar/Desktop/F1UI/.build/index-build/arm64-apple-macosx/debug/F1Core.build/SectorSplit.dia"
+  },
+  "/Users/bstar/Desktop/F1Core/Sources/F1Core/Models/TelemetryPoint.swift": {
+    "dependencies": "/Users/bstar/Desktop/F1UI/.build/index-build/arm64-apple-macosx/debug/F1Core.build/TelemetryPoint.d",
+    "object": "/Users/bstar/Desktop/F1UI/.build/index-build/arm64-apple-macosx/debug/F1Core.build/TelemetryPoint.swift.o",
+    "swiftmodule": "/Users/bstar/Desktop/F1UI/.build/index-build/arm64-apple-macosx/debug/F1Core.build/TelemetryPoint~partial.swiftmodule",
+    "swift-dependencies": "/Users/bstar/Desktop/F1UI/.build/index-build/arm64-apple-macosx/debug/F1Core.build/TelemetryPoint.swiftdeps",
+    "diagnostics": "/Users/bstar/Desktop/F1UI/.build/index-build/arm64-apple-macosx/debug/F1Core.build/TelemetryPoint.dia"
+  },
+  "/Users/bstar/Desktop/F1Core/Sources/F1Core/Services/RingBuffer.swift": {
+    "dependencies": "/Users/bstar/Desktop/F1UI/.build/index-build/arm64-apple-macosx/debug/F1Core.build/RingBuffer.d",
+    "object": "/Users/bstar/Desktop/F1UI/.build/index-build/arm64-apple-macosx/debug/F1Core.build/RingBuffer.swift.o",
+    "swiftmodule": "/Users/bstar/Desktop/F1UI/.build/index-build/arm64-apple-macosx/debug/F1Core.build/RingBuffer~partial.swiftmodule",
+    "swift-dependencies": "/Users/bstar/Desktop/F1UI/.build/index-build/arm64-apple-macosx/debug/F1Core.build/RingBuffer.swiftdeps",
+    "diagnostics": "/Users/bstar/Desktop/F1UI/.build/index-build/arm64-apple-macosx/debug/F1Core.build/RingBuffer.dia"
+  },
+  "/Users/bstar/Desktop/F1Core/Sources/F1Core/Services/TelemetryBufferService.swift": {
+    "dependencies": "/Users/bstar/Desktop/F1UI/.build/index-build/arm64-apple-macosx/debug/F1Core.build/TelemetryBufferService.d",
+    "object": "/Users/bstar/Desktop/F1UI/.build/index-build/arm64-apple-macosx/debug/F1Core.build/TelemetryBufferService.swift.o",
+    "swiftmodule": "/Users/bstar/Desktop/F1UI/.build/index-build/arm64-apple-macosx/debug/F1Core.build/TelemetryBufferService~partial.swiftmodule",
+    "swift-dependencies": "/Users/bstar/Desktop/F1UI/.build/index-build/arm64-apple-macosx/debug/F1Core.build/TelemetryBufferService.swiftdeps",
+    "diagnostics": "/Users/bstar/Desktop/F1UI/.build/index-build/arm64-apple-macosx/debug/F1Core.build/TelemetryBufferService.dia"
+  }
+}

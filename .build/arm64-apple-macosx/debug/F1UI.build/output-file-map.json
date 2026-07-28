@@ -1,0 +1,61 @@
+{
+  "": {
+    "swift-dependencies": "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/master.swiftdeps"
+  },
+  "/Users/bstar/Desktop/F1UI/Sources/F1UI/DesignSystem/Tokens.swift": {
+    "dependencies": "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/Tokens.d",
+    "object": "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/Tokens.swift.o",
+    "swiftmodule": "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/Tokens~partial.swiftmodule",
+    "swift-dependencies": "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/Tokens.swiftdeps",
+    "diagnostics": "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/Tokens.dia"
+  },
+  "/Users/bstar/Desktop/F1UI/Sources/F1UI/ViewModels/DriverDeltaVM.swift": {
+    "dependencies": "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/DriverDeltaVM.d",
+    "object": "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/DriverDeltaVM.swift.o",
+    "swiftmodule": "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/DriverDeltaVM~partial.swiftmodule",
+    "swift-dependencies": "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/DriverDeltaVM.swiftdeps",
+    "diagnostics": "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/DriverDeltaVM.dia"
+  },
+  "/Users/bstar/Desktop/F1UI/Sources/F1UI/ViewModels/TelemetryGraphVM.swift": {
+    "dependencies": "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/TelemetryGraphVM.d",
+    "object": "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/TelemetryGraphVM.swift.o",
+    "swiftmodule": "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/TelemetryGraphVM~partial.swiftmodule",
+    "swift-dependencies": "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/TelemetryGraphVM.swiftdeps",
+    "diagnostics": "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/TelemetryGraphVM.dia"
+  },
+  "/Users/bstar/Desktop/F1UI/Sources/F1UI/ViewModels/TimingTowerVM.swift": {
+    "dependencies": "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/TimingTowerVM.d",
+    "object": "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/TimingTowerVM.swift.o",
+    "swiftmodule": "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/TimingTowerVM~partial.swiftmodule",
+    "swift-dependencies": "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/TimingTowerVM.swiftdeps",
+    "diagnostics": "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/TimingTowerVM.dia"
+  },
+  "/Users/bstar/Desktop/F1UI/Sources/F1UI/Views/DriverDeltaRow.swift": {
+    "dependencies": "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/DriverDeltaRow.d",
+    "object": "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/DriverDeltaRow.swift.o",
+    "swiftmodule": "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/DriverDeltaRow~partial.swiftmodule",
+    "swift-dependencies": "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/DriverDeltaRow.swiftdeps",
+    "diagnostics": "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/DriverDeltaRow.dia"
+  },
+  "/Users/bstar/Desktop/F1UI/Sources/F1UI/Views/LapTimerView.swift": {
+    "dependencies": "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/LapTimerView.d",
+    "object": "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/LapTimerView.swift.o",
+    "swiftmodule": "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/LapTimerView~partial.swiftmodule",
+    "swift-dependencies": "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/LapTimerView.swiftdeps",
+    "diagnostics": "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/LapTimerView.dia"
+  },
+  "/Users/bstar/Desktop/F1UI/Sources/F1UI/Views/TelemetryGraphView.swift": {
+    "dependencies": "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/TelemetryGraphView.d",
+    "object": "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/TelemetryGraphView.swift.o",
+    "swiftmodule": "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/TelemetryGraphView~partial.swiftmodule",
+    "swift-dependencies": "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/TelemetryGraphView.swiftdeps",
+    "diagnostics": "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/TelemetryGraphView.dia"
+  },
+  "/Users/bstar/Desktop/F1UI/Sources/F1UI/Views/TimingTowerView.swift": {
+    "dependencies": "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/TimingTowerView.d",
+    "object": "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/TimingTowerView.swift.o",
+    "swiftmodule": "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/TimingTowerView~partial.swiftmodule",
+    "swift-dependencies": "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/TimingTowerView.swiftdeps",
+    "diagnostics": "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/TimingTowerView.dia"
+  }
+}

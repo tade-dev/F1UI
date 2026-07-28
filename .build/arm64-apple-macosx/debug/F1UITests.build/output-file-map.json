@@ -1,0 +1,33 @@
+{
+  "": {
+    "swift-dependencies": "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UITests.build/master.swiftdeps"
+  },
+  "/Users/bstar/Desktop/F1UI/Tests/F1UITests/DriverDeltaVMTests.swift": {
+    "dependencies": "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UITests.build/DriverDeltaVMTests.d",
+    "object": "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UITests.build/DriverDeltaVMTests.swift.o",
+    "swiftmodule": "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UITests.build/DriverDeltaVMTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UITests.build/DriverDeltaVMTests.swiftdeps",
+    "diagnostics": "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UITests.build/DriverDeltaVMTests.dia"
+  },
+  "/Users/bstar/Desktop/F1UI/Tests/F1UITests/TelemetryGraphVMTests.swift": {
+    "dependencies": "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UITests.build/TelemetryGraphVMTests.d",
+    "object": "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UITests.build/TelemetryGraphVMTests.swift.o",
+    "swiftmodule": "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UITests.build/TelemetryGraphVMTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UITests.build/TelemetryGraphVMTests.swiftdeps",
+    "diagnostics": "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UITests.build/TelemetryGraphVMTests.dia"
+  },
+  "/Users/bstar/Desktop/F1UI/Tests/F1UITests/TimingTowerVMTests.swift": {
+    "dependencies": "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UITests.build/TimingTowerVMTests.d",
+    "object": "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UITests.build/TimingTowerVMTests.swift.o",
+    "swiftmodule": "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UITests.build/TimingTowerVMTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UITests.build/TimingTowerVMTests.swiftdeps",
+    "diagnostics": "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UITests.build/TimingTowerVMTests.dia"
+  },
+  "/Users/bstar/Desktop/F1UI/Tests/F1UITests/TokensTests.swift": {
+    "dependencies": "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UITests.build/TokensTests.d",
+    "object": "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UITests.build/TokensTests.swift.o",
+    "swiftmodule": "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UITests.build/TokensTests~partial.swiftmodule",
+    "swift-dependencies": "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UITests.build/TokensTests.swiftdeps",
+    "diagnostics": "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UITests.build/TokensTests.dia"
+  }
+}

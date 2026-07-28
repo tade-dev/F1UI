@@ -1,0 +1,27 @@
+{
+  "object" : {
+    "artifacts" : [
+
+    ],
+    "dependencies" : [
+      {
+        "basedOn" : null,
+        "packageRef" : {
+          "identity" : "f1core",
+          "kind" : "fileSystem",
+          "location" : "/Users/bstar/Desktop/F1Core",
+          "name" : "F1Core"
+        },
+        "state" : {
+          "name" : "fileSystem",
+          "path" : "/Users/bstar/Desktop/F1Core"
+        },
+        "subpath" : "f1core"
+      }
+    ],
+    "prebuilts" : [
+
+    ]
+  },
+  "version" : 7
+}

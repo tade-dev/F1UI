@@ -1,0 +1,43 @@
+client:
+  name: basic
+  file-system: device-agnostic
+tools: {}
+targets:
+  "F1Core-arm64-apple-macosx26.0-debug.module": ["<F1Core-arm64-apple-macosx26.0-debug.module>"]
+  "PackageStructure": ["<PackageStructure>"]
+  "main": []
+  "test": []
+default: "main"
+commands:
+  "/Users/bstar/Desktop/F1UI/.build/index-build/arm64-apple-macosx/debug/F1Core.build/sources":
+    tool: write-auxiliary-file
+    inputs: ["<sources-file-list>","/Users/bstar/Desktop/F1Core/Sources/F1Core/Engines/TimingEngine.swift","/Users/bstar/Desktop/F1Core/Sources/F1Core/Models/Delta.swift","/Users/bstar/Desktop/F1Core/Sources/F1Core/Models/Driver.swift","/Users/bstar/Desktop/F1Core/Sources/F1Core/Models/SectorSplit.swift","/Users/bstar/Desktop/F1Core/Sources/F1Core/Models/TelemetryPoint.swift","/Users/bstar/Desktop/F1Core/Sources/F1Core/Services/RingBuffer.swift","/Users/bstar/Desktop/F1Core/Sources/F1Core/Services/TelemetryBufferService.swift"]
+    outputs: ["/Users/bstar/Desktop/F1UI/.build/index-build/arm64-apple-macosx/debug/F1Core.build/sources"]
+    description: "Write auxiliary file /Users/bstar/Desktop/F1UI/.build/index-build/arm64-apple-macosx/debug/F1Core.build/sources"
+
+  "/Users/bstar/Desktop/F1UI/.build/index-build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt":
+    tool: write-auxiliary-file
+    inputs: ["<swift-get-version>","/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"]
+    outputs: ["/Users/bstar/Desktop/F1UI/.build/index-build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"]
+    always-out-of-date: "true"
+    description: "Write auxiliary file /Users/bstar/Desktop/F1UI/.build/index-build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+
+  "<F1Core-arm64-apple-macosx26.0-debug.module>":
+    tool: phony
+    inputs: ["/Users/bstar/Desktop/F1UI/.build/index-build/arm64-apple-macosx/debug/Modules/F1Core.swiftmodule"]
+    outputs: ["<F1Core-arm64-apple-macosx26.0-debug.module>"]
+
+  "C.F1Core-arm64-apple-macosx26.0-debug.module":
+    tool: shell
+    inputs: ["/Users/bstar/Desktop/F1Core/Sources/F1Core/Engines/TimingEngine.swift","/Users/bstar/Desktop/F1Core/Sources/F1Core/Models/Delta.swift","/Users/bstar/Desktop/F1Core/Sources/F1Core/Models/Driver.swift","/Users/bstar/Desktop/F1Core/Sources/F1Core/Models/SectorSplit.swift","/Users/bstar/Desktop/F1Core/Sources/F1Core/Models/TelemetryPoint.swift","/Users/bstar/Desktop/F1Core/Sources/F1Core/Services/RingBuffer.swift","/Users/bstar/Desktop/F1Core/Sources/F1Core/Services/TelemetryBufferService.swift","/Users/bstar/Desktop/F1UI/.build/index-build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt","/Users/bstar/Desktop/F1UI/.build/index-build/arm64-apple-macosx/debug/F1Core.build/sources"]
+    outputs: ["/Users/bstar/Desktop/F1UI/.build/index-build/arm64-apple-macosx/debug/Modules/F1Core.swiftmodule"]
+    description: "Compiling Swift Module 'F1Core' (7 sources)"
+    args: ["/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc","-module-name","F1Core","-emit-dependencies","-emit-module","-emit-module-path","/Users/bstar/Desktop/F1UI/.build/index-build/arm64-apple-macosx/debug/Modules/F1Core.swiftmodule","-output-file-map","/Users/bstar/Desktop/F1UI/.build/index-build/arm64-apple-macosx/debug/F1Core.build/output-file-map.json","-parse-as-library","-incremental","@/Users/bstar/Desktop/F1UI/.build/index-build/arm64-apple-macosx/debug/F1Core.build/sources","-I","/Users/bstar/Desktop/F1UI/.build/index-build/arm64-apple-macosx/debug/Modules","-target","arm64-apple-macosx13.0","-incremental","-enable-batch-mode","-serialize-diagnostics","-index-store-path","/Users/bstar/Desktop/F1UI/.build/index-build/arm64-apple-macosx/debug/index/store","-Onone","-enable-testing","-j10","-DSWIFT_PACKAGE","-DDEBUG","-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE","-module-cache-path","/Users/bstar/Desktop/F1UI/.build/index-build/arm64-apple-macosx/debug/ModuleCache","-parseable-output","-parse-as-library","-emit-objc-header","-emit-objc-header-path","/Users/bstar/Desktop/F1UI/.build/index-build/arm64-apple-macosx/debug/F1Core.build/include/F1Core-Swift.h","-swift-version","5","-Xfrontend","-experimental-lazy-typecheck","-Xfrontend","-experimental-skip-all-function-bodies","-Xfrontend","-experimental-allow-module-with-compiler-errors","-Xfrontend","-empty-abi-descriptor","-plugin-path","/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing","-sdk","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk","-F","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks","-F","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks","-I","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib","-L","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib","-g","-Xcc","-isysroot","-Xcc","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk","-Xcc","-F","-Xcc","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks","-Xcc","-F","-Xcc","/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks","-Xcc","-fPIC","-Xcc","-g","-package-name","f1core"]
+
+  "PackageStructure":
+    tool: package-structure-tool
+    inputs: []
+    outputs: ["<PackageStructure>"]
+    description: "Planning build"
+    allow-missing-inputs: true
+

@@ -1,0 +1,3 @@
+module F1Core {
+    header "/Users/bstar/Desktop/F1UI/.build/index-build/arm64-apple-macosx/debug/F1Core.build/include/F1Core-Swift.h"
+}

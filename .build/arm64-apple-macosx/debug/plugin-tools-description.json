@@ -1,0 +1,1136 @@
+{
+  "builtTestProducts" : [
+    {
+      "binaryPath" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UIPackageTests.xctest/Contents/MacOS/F1UIPackageTests",
+      "packagePath" : "/Users/bstar/Desktop/F1UI",
+      "productName" : "F1UIPackageTests"
+    }
+  ],
+  "copyCommands" : {
+
+  },
+  "explicitTargetDependencyImportCheckingMode" : {
+    "none" : {
+
+    }
+  },
+  "generatedSourceTargetSet" : [
+
+  ],
+  "pluginDescriptions" : [
+
+  ],
+  "swiftCommands" : {
+    "C.F1Core-arm64-apple-macosx26.0-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1Core.build/sources",
+      "importPath" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1Core/Sources/F1Core/Engines/TimingEngine.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1Core/Sources/F1Core/Models/Delta.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1Core/Sources/F1Core/Models/Driver.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1Core/Sources/F1Core/Models/SectorSplit.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1Core/Sources/F1Core/Models/TelemetryPoint.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1Core/Sources/F1Core/Services/RingBuffer.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1Core/Sources/F1Core/Services/TelemetryBufferService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1Core.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "F1Core",
+      "moduleOutputPath" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/Modules/F1Core.swiftmodule",
+      "objects" : [
+        "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1Core.build/TimingEngine.swift.o",
+        "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1Core.build/Delta.swift.o",
+        "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1Core.build/Driver.swift.o",
+        "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1Core.build/SectorSplit.swift.o",
+        "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1Core.build/TelemetryPoint.swift.o",
+        "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1Core.build/RingBuffer.swift.o",
+        "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1Core.build/TelemetryBufferService.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx13.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j10",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1Core.build/include/F1Core-Swift.h",
+        "-swift-version",
+        "5",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "f1core"
+      ],
+      "outputFileMapPath" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1Core.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1Core.build/TimingEngine.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1Core.build/Delta.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1Core.build/Driver.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1Core.build/SectorSplit.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1Core.build/TelemetryPoint.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1Core.build/RingBuffer.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1Core.build/TelemetryBufferService.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/Modules/F1Core.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/bstar/Desktop/F1Core/Sources/F1Core/Engines/TimingEngine.swift",
+        "/Users/bstar/Desktop/F1Core/Sources/F1Core/Models/Delta.swift",
+        "/Users/bstar/Desktop/F1Core/Sources/F1Core/Models/Driver.swift",
+        "/Users/bstar/Desktop/F1Core/Sources/F1Core/Models/SectorSplit.swift",
+        "/Users/bstar/Desktop/F1Core/Sources/F1Core/Models/TelemetryPoint.swift",
+        "/Users/bstar/Desktop/F1Core/Sources/F1Core/Services/RingBuffer.swift",
+        "/Users/bstar/Desktop/F1Core/Sources/F1Core/Services/TelemetryBufferService.swift"
+      ],
+      "tempsPath" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1Core.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.F1UI-arm64-apple-macosx26.0-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/sources",
+      "importPath" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/Sources/F1UI/DesignSystem/Tokens.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/Sources/F1UI/ViewModels/DriverDeltaVM.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/Sources/F1UI/ViewModels/TelemetryGraphVM.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/Sources/F1UI/ViewModels/TimingTowerVM.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/Sources/F1UI/Views/DriverDeltaRow.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/Sources/F1UI/Views/LapTimerView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/Sources/F1UI/Views/TelemetryGraphView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/Sources/F1UI/Views/TimingTowerView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/Modules/F1Core.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "F1UI",
+      "moduleOutputPath" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/Modules/F1UI.swiftmodule",
+      "objects" : [
+        "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/Tokens.swift.o",
+        "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/DriverDeltaVM.swift.o",
+        "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/TelemetryGraphVM.swift.o",
+        "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/TimingTowerVM.swift.o",
+        "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/DriverDeltaRow.swift.o",
+        "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/LapTimerView.swift.o",
+        "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/TelemetryGraphView.swift.o",
+        "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/TimingTowerView.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx13.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-j10",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/include/F1UI-Swift.h",
+        "-swift-version",
+        "5",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "f1ui"
+      ],
+      "outputFileMapPath" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/Tokens.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/DriverDeltaVM.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/TelemetryGraphVM.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/TimingTowerVM.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/DriverDeltaRow.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/LapTimerView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/TelemetryGraphView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/TimingTowerView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/Modules/F1UI.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/bstar/Desktop/F1UI/Sources/F1UI/DesignSystem/Tokens.swift",
+        "/Users/bstar/Desktop/F1UI/Sources/F1UI/ViewModels/DriverDeltaVM.swift",
+        "/Users/bstar/Desktop/F1UI/Sources/F1UI/ViewModels/TelemetryGraphVM.swift",
+        "/Users/bstar/Desktop/F1UI/Sources/F1UI/ViewModels/TimingTowerVM.swift",
+        "/Users/bstar/Desktop/F1UI/Sources/F1UI/Views/DriverDeltaRow.swift",
+        "/Users/bstar/Desktop/F1UI/Sources/F1UI/Views/LapTimerView.swift",
+        "/Users/bstar/Desktop/F1UI/Sources/F1UI/Views/TelemetryGraphView.swift",
+        "/Users/bstar/Desktop/F1UI/Sources/F1UI/Views/TimingTowerView.swift"
+      ],
+      "tempsPath" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.F1UIPackageTests-arm64-apple-macosx26.0-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UIPackageTests.build/sources",
+      "importPath" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UIPackageTests.derived/runner.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/Modules/F1UITests.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UIPackageTests.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "F1UIPackageTests",
+      "moduleOutputPath" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/Modules/F1UIPackageTests.swiftmodule",
+      "objects" : [
+        "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UIPackageTests.build/runner.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx13.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-Xfrontend",
+        "-enable-cross-import-overlays",
+        "-j10",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-emit-objc-header",
+        "-emit-objc-header-path",
+        "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UIPackageTests.build/include/F1UIPackageTests-Swift.h",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "f1ui"
+      ],
+      "outputFileMapPath" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UIPackageTests.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UIPackageTests.build/runner.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/Modules/F1UIPackageTests.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UIPackageTests.derived/runner.swift"
+      ],
+      "tempsPath" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UIPackageTests.build",
+      "wholeModuleOptimization" : false
+    },
+    "C.F1UITests-arm64-apple-macosx26.0-debug.module" : {
+      "executable" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "fileList" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UITests.build/sources",
+      "importPath" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/Tests/F1UITests/DriverDeltaVMTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/Tests/F1UITests/TelemetryGraphVMTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/Tests/F1UITests/TimingTowerVMTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/Tests/F1UITests/TokensTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/Modules/F1UI.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/Modules/F1Core.swiftmodule"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UITests.build/sources"
+        }
+      ],
+      "isLibrary" : true,
+      "moduleName" : "F1UITests",
+      "moduleOutputPath" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/Modules/F1UITests.swiftmodule",
+      "objects" : [
+        "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UITests.build/DriverDeltaVMTests.swift.o",
+        "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UITests.build/TelemetryGraphVMTests.swift.o",
+        "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UITests.build/TimingTowerVMTests.swift.o",
+        "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UITests.build/TokensTests.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx14.0",
+        "-incremental",
+        "-enable-batch-mode",
+        "-serialize-diagnostics",
+        "-index-store-path",
+        "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/index/store",
+        "-Onone",
+        "-enable-testing",
+        "-Xfrontend",
+        "-enable-cross-import-overlays",
+        "-j10",
+        "-DSWIFT_PACKAGE",
+        "-DDEBUG",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/ModuleCache",
+        "-parseable-output",
+        "-parse-as-library",
+        "-swift-version",
+        "5",
+        "-plugin-path",
+        "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-F",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-I",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-L",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+        "-Xcc",
+        "-F",
+        "-Xcc",
+        "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "f1ui"
+      ],
+      "outputFileMapPath" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UITests.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UITests.build/DriverDeltaVMTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UITests.build/TelemetryGraphVMTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UITests.build/TimingTowerVMTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UITests.build/TokensTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/Modules/F1UITests.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/bstar/Desktop/F1UI/Tests/F1UITests/DriverDeltaVMTests.swift",
+        "/Users/bstar/Desktop/F1UI/Tests/F1UITests/TelemetryGraphVMTests.swift",
+        "/Users/bstar/Desktop/F1UI/Tests/F1UITests/TimingTowerVMTests.swift",
+        "/Users/bstar/Desktop/F1UI/Tests/F1UITests/TokensTests.swift"
+      ],
+      "tempsPath" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UITests.build",
+      "wholeModuleOptimization" : false
+    }
+  },
+  "swiftFrontendCommands" : {
+
+  },
+  "swiftTargetScanArgs" : {
+    "F1Core" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "F1Core",
+      "-package-name",
+      "f1core",
+      "-c",
+      "/Users/bstar/Desktop/F1Core/Sources/F1Core/Engines/TimingEngine.swift",
+      "/Users/bstar/Desktop/F1Core/Sources/F1Core/Models/Delta.swift",
+      "/Users/bstar/Desktop/F1Core/Sources/F1Core/Models/Driver.swift",
+      "/Users/bstar/Desktop/F1Core/Sources/F1Core/Models/SectorSplit.swift",
+      "/Users/bstar/Desktop/F1Core/Sources/F1Core/Models/TelemetryPoint.swift",
+      "/Users/bstar/Desktop/F1Core/Sources/F1Core/Services/RingBuffer.swift",
+      "/Users/bstar/Desktop/F1Core/Sources/F1Core/Services/TelemetryBufferService.swift",
+      "-I",
+      "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx13.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j10",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1Core.build/include/F1Core-Swift.h",
+      "-swift-version",
+      "5",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "f1core",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ],
+    "F1UI" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "F1UI",
+      "-package-name",
+      "f1ui",
+      "-c",
+      "/Users/bstar/Desktop/F1UI/Sources/F1UI/DesignSystem/Tokens.swift",
+      "/Users/bstar/Desktop/F1UI/Sources/F1UI/ViewModels/DriverDeltaVM.swift",
+      "/Users/bstar/Desktop/F1UI/Sources/F1UI/ViewModels/TelemetryGraphVM.swift",
+      "/Users/bstar/Desktop/F1UI/Sources/F1UI/ViewModels/TimingTowerVM.swift",
+      "/Users/bstar/Desktop/F1UI/Sources/F1UI/Views/DriverDeltaRow.swift",
+      "/Users/bstar/Desktop/F1UI/Sources/F1UI/Views/LapTimerView.swift",
+      "/Users/bstar/Desktop/F1UI/Sources/F1UI/Views/TelemetryGraphView.swift",
+      "/Users/bstar/Desktop/F1UI/Sources/F1UI/Views/TimingTowerView.swift",
+      "-I",
+      "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx13.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-j10",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/include/F1UI-Swift.h",
+      "-swift-version",
+      "5",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "f1ui",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ],
+    "F1UIPackageTests" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "F1UIPackageTests",
+      "-package-name",
+      "f1ui",
+      "-c",
+      "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UIPackageTests.derived/runner.swift",
+      "-I",
+      "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx13.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-Xfrontend",
+      "-enable-cross-import-overlays",
+      "-j10",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-emit-objc-header",
+      "-emit-objc-header-path",
+      "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UIPackageTests.build/include/F1UIPackageTests-Swift.h",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "f1ui",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ],
+    "F1UITests" : [
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc",
+      "-module-name",
+      "F1UITests",
+      "-package-name",
+      "f1ui",
+      "-c",
+      "/Users/bstar/Desktop/F1UI/Tests/F1UITests/DriverDeltaVMTests.swift",
+      "/Users/bstar/Desktop/F1UI/Tests/F1UITests/TelemetryGraphVMTests.swift",
+      "/Users/bstar/Desktop/F1UI/Tests/F1UITests/TimingTowerVMTests.swift",
+      "/Users/bstar/Desktop/F1UI/Tests/F1UITests/TokensTests.swift",
+      "-I",
+      "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/Modules",
+      "-target",
+      "arm64-apple-macosx14.0",
+      "-incremental",
+      "-enable-batch-mode",
+      "-serialize-diagnostics",
+      "-index-store-path",
+      "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/index/store",
+      "-Onone",
+      "-enable-testing",
+      "-Xfrontend",
+      "-enable-cross-import-overlays",
+      "-j10",
+      "-DSWIFT_PACKAGE",
+      "-DDEBUG",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/ModuleCache",
+      "-parseable-output",
+      "-parse-as-library",
+      "-swift-version",
+      "5",
+      "-plugin-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-F",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-I",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-L",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/usr/lib",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.2.sdk",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/Frameworks",
+      "-Xcc",
+      "-F",
+      "-Xcc",
+      "/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/Library/PrivateFrameworks",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "f1ui",
+      "-driver-use-frontend-path",
+      "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+    ]
+  },
+  "targetDependencyMap" : {
+    "F1Core" : [
+
+    ],
+    "F1UI" : [
+      "F1Core"
+    ],
+    "F1UIPackageTests" : [
+      "F1UITests",
+      "F1UI",
+      "F1Core"
+    ],
+    "F1UITests" : [
+      "F1UI",
+      "F1Core"
+    ]
+  },
+  "testDiscoveryCommands" : {
+
+  },
+  "testEntryPointCommands" : {
+    "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UIPackageTests.derived/runner.swift" : {
+      "inputs" : [
+
+      ],
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UIPackageTests.derived/runner.swift"
+        }
+      ]
+    }
+  },
+  "traitConfiguration" : {
+    "default" : {
+
+    }
+  },
+  "writeCommands" : {
+    "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1Core.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1Core/Sources/F1Core/Engines/TimingEngine.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1Core/Sources/F1Core/Models/Delta.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1Core/Sources/F1Core/Models/Driver.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1Core/Sources/F1Core/Models/SectorSplit.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1Core/Sources/F1Core/Models/TelemetryPoint.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1Core/Sources/F1Core/Services/RingBuffer.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1Core/Sources/F1Core/Services/TelemetryBufferService.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1Core.build/sources"
+    },
+    "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/Sources/F1UI/DesignSystem/Tokens.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/Sources/F1UI/ViewModels/DriverDeltaVM.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/Sources/F1UI/ViewModels/TelemetryGraphVM.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/Sources/F1UI/ViewModels/TimingTowerVM.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/Sources/F1UI/Views/DriverDeltaRow.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/Sources/F1UI/Views/LapTimerView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/Sources/F1UI/Views/TelemetryGraphView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/Sources/F1UI/Views/TimingTowerView.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/sources"
+    },
+    "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UIPackageTests.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UIPackageTests.derived/runner.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UIPackageTests.build/sources"
+    },
+    "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UIPackageTests.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1Core.build/Delta.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1Core.build/Driver.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1Core.build/RingBuffer.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1Core.build/SectorSplit.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1Core.build/TelemetryBufferService.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1Core.build/TelemetryPoint.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1Core.build/TimingEngine.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/DriverDeltaRow.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/DriverDeltaVM.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/LapTimerView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/TelemetryGraphVM.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/TelemetryGraphView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/TimingTowerVM.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/TimingTowerView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UI.build/Tokens.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UIPackageTests.build/runner.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UITests.build/DriverDeltaVMTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UITests.build/TelemetryGraphVMTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UITests.build/TimingTowerVMTests.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UITests.build/TokensTests.swift.o"
+        }
+      ],
+      "outputFilePath" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UIPackageTests.product/Objects.LinkFileList"
+    },
+    "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UITests.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/Tests/F1UITests/DriverDeltaVMTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/Tests/F1UITests/TelemetryGraphVMTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/Tests/F1UITests/TimingTowerVMTests.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/bstar/Desktop/F1UI/Tests/F1UITests/TokensTests.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/F1UITests.build/sources"
+    },
+    "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt" : {
+      "alwaysOutOfDate" : true,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<swift-get-version>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc"
+        }
+      ],
+      "outputFilePath" : "/Users/bstar/Desktop/F1UI/.build/arm64-apple-macosx/debug/swift-version--58304C5D6DBC2206.txt"
+    }
+  }
+}
